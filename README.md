@@ -1,5 +1,4 @@
 ![Aditya Singh](banner.png)
-<h1 align="center">Aditya Singh</h1>
 <h3 align="center">Data & Machine Learning Enthusiast | B.Tech CSE (AI & ML), 2027</h3>
 
 <p align="center">
