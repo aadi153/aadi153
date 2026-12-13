@@ -1,32 +1,61 @@
+<h1 align="center">Aditya Singh</h1>
+<h3 align="center">Data & Machine Learning Enthusiast | B.Tech CSE (AI & ML), 2027</h3>
 
-<!--
-**aadi153/aadi153** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <a href="https://www.linkedin.com/in/aditya-singh-61b45a317"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="mailto:adityasingh639473@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge" alt="Email"></a>
+</p>
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-# Hi, I'm Aditya Singh 👋
-
-Final-year B.Tech CSE (AI & ML) student, graduating in 2027.
+## About Me
+Final-year B.Tech student from Noida, interested in turning data into useful insights and machine learning solutions.
 
 - 💼 Machine Learning Intern at SAM AI Technologies (May 2026)
-- 🔍 Looking for Data Analyst, Data Science, ML and Python roles
+- 🎯 Open to Data Analyst, Data Science, ML and Python roles
 
-## Skills
-Python · SQL · Pandas · NumPy · scikit-learn · Matplotlib · Seaborn · Power BI · Excel
+## Tech Stack
 
-## Projects
-- [Diabetes Prediction](https://github.com/aadi153/Diabetes-Prediction): Random Forest (team project)
-- [SMS Spam Detection](https://github.com/aadi153/Spam-SMS-Detection): NLP with TF-IDF
-- [Support Ticket Analysis](https://github.com/aadi153/Customer-Support-Ticket): sentiment analysis and K-Means
 
-## Contact
-[LinkedIn](https://www.linkedin.com/in/aditya-singh-61b45a317) · adityasingh639473@gmail.com
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+
+
+
+
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square)
+
+
+
+
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+
+
+
+
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+
+
+
+
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+
+
+
+
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square)
+
+
+
+
+![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square)
+
+
+
+## Featured Projects
+
+| Project | Description | Highlights |
+|---|---|---|
+| [Diabetes Prediction](https://github.com/aadi153/Diabetes-Prediction) | Predicts diabetes from health data (team project) | Random Forest, 96.84% accuracy |
+| [SMS Spam Detection](https://github.com/aadi153/Spam-SMS-Detection) | Classifies spam messages | NLP, TF-IDF, 96.4% accuracy |
+| [Support Ticket Analysis](https://github.com/aadi153/Customer-Support-Ticket) | Analyzes customer tickets | Sentiment analysis, K-Means |
+| [Iris Classification](https://github.com/aadi153/IRIS-FLOWER-CLASSIFICATION) | Classifies flower species | K-Nearest Neighbors |
